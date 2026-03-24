@@ -1,0 +1,21 @@
+# Testing artifacts
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Test outputs
+test-results/
+screenshots/
